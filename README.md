@@ -13,11 +13,11 @@
 
 ## Схема подключения:
 
-![Схема подключения](https://github.com/VGCH/air_quality_sensor_ENS160+AHT21/blob/main/images/circut.png)
+![Схема подключения](https://github.com/VGCH/air_quality_sensor_ENS160-AHT21/blob/main/images/circut.png)
 
 ## Внешний вид датчика:
 
-![Внешний вид датчика](https://github.com/VGCH/air_quality_sensor_ENS160+AHT21/blob/main/images/device.jpg)
+![Внешний вид датчика](https://github.com/VGCH/air_quality_sensor_ENS160-AHT21/blob/main/images/device.jpg)
 
 Полное описание в статье на Хабре
 
